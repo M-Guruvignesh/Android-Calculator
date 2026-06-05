@@ -20,8 +20,3 @@ Simple Calculator is a clean, fast, and easy-to-use Android calculator app built
 ## App Preview
 
 Add screenshots of your app here.
-
-```markdown
-![Home Screen](screenshots/home.jpeg)
-![Calculation Preview](screenshots/calculation.jpeg)
-![Large Number Result](screenshots/subtraction.jpeg)
